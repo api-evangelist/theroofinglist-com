@@ -1,4 +1,4 @@
-# theroofinglist-com
+# The Roofing List
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-theroofinglist-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://theroofinglist.com/
+The Roofing List is an online platform that connects homeowners with local roofing contractors across the United States. It offers searchable directories, estimates, reviews, and tools for both consumers and roofing professionals. The site provides templates, guides, and software integrations to help contractors manage their business and showcase their services to potential customers.
+
+**Areas:** Roofing · Contractors · Marketplace · Homeowners · Tools
+
+## The Roofing List on APIs.io
+
+Everything profiled for The Roofing List is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/theroofinglist-com/](https://apis.io/providers/theroofinglist-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [The Roofing List Contractors API](https://apis.io/apis/theroofinglist-com/theroofinglist-com-contractors-api/) — Search and read contractor listings.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [The Roofing List Agentic Access](https://apis.io/agentic-access/theroofinglist-com/theroofinglist-com-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [ContractorList](https://apis.io/schemas/theroofinglist-com/theroofinglist-com-contractor-list/)
+- [PublicContractor](https://apis.io/schemas/theroofinglist-com/theroofinglist-com-public-contractor/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Theroofinglist Com Context](https://apis.io/jsonld/theroofinglist-com/theroofinglist-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [The Roofing List API Rules](https://apis.io/rules/theroofinglist-com/theroofinglist-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The Roofing List Domain Security](https://apis.io/security/theroofinglist-com/theroofinglist-com-domain-security/)
+- [The Roofing List Vulnerability Disclosure](https://apis.io/security/theroofinglist-com/theroofinglist-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://theroofinglist.com/)
+- [Documentation](https://theroofinglist.com/developers/)
+- [Getting started](https://theroofinglist.com/about/)
+- [API reference](https://mcp.theroofinglist.com/openapi.json)
+- [Support](https://theroofinglist.com/contact/)
+- [Blog](https://theroofinglist.com/press/)
+- [Terms of service](https://theroofinglist.com/terms/)
+- [Privacy policy](https://theroofinglist.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 46.6** — developing · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 58.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 21.1 |
+
+**Agent readiness 39.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/theroofinglist-com/](https://apis.io/providers/theroofinglist-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The Roofing List: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/theroofinglist-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
